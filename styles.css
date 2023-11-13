@@ -1,0 +1,27 @@
+
+        /* Custom CSS for styling */
+        body {
+            background-color: #ffffff;
+            color: #000000;
+        }
+        /* Set the Daily Sales section to the specified dimensions */
+        #daily-sales {
+            height: 680px;
+        }
+        /* Style the Current Weather section */
+        #current-weather {
+            background-color: #fee600;
+            padding: 20px;
+        }
+        /* Style the Rolling Announcements section */
+        #rolling-announcements {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 20px;
+        }
+        /* Style the Rolling QR Codes section */
+        #rolling-qr-codes {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 20px;
+        }
