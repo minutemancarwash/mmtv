@@ -19,7 +19,6 @@
       ],
       "total_sales": 24
     },
-    // ... more salespeople
   ],
   "store_performance": [
     {
@@ -32,7 +31,6 @@
       "memberships_sold": 6,
       "non_members": 88
     },
-    // ... more stores
   ],
   "date_range": {
     "start_date": "11/12/23",
