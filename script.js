@@ -3,7 +3,7 @@ function calculatePace(membershipsSold, nonMembers) {
 }
 
 $(document).ready(function () {
-    $.getJSON('data.json', function(data) {
+    $.getJSON('https://cvtv.cleanviewautowash.com/data.json', function(data) {
         let tbody = $('#leaderboard-body');
         data.sales_data.forEach((person, index) => {
             let pace = calculatePace(person.total_sales, person.stores.length > 0 ? person.stores[0].non_members : 0);
