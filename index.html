@@ -6,90 +6,78 @@
     <style>
         .card-custom {
             color: black; /* Text color */
-            background-color: FEE600; /* Card background color */
+            background-color: #FEE600; /* Card background color */
             border: 1px solid black; /* Card border color */
         }
     </style>
 </head>
 <body>
 
-<div class="container mt-5">
-    <!-- Row 1 -->
-    <div class="row">
-        <div class="col-md-4 mb-4">
+    <div class="container mt-5">
+        <div class="card-columns">
+            <!-- Card 1 -->
             <div class="card card-custom">
                 <div class="card-body">
-                    Content 1
+                    <a href="https://www.cleanviewautowash.com" target="_blank"><img src="https://r2.cleanviewautowash.com/logo.svg"></a>
                 </div>
             </div>
-        </div>
-        <div class="col-md-4 mb-4">
+            <!-- Card 2 -->
             <div class="card card-custom">
-                <div class="card-body">
-                    Content 2
+                <div class="card-body" id="cleaningList"></div>
+            </div>
+            <!-- Card 3 -->
+            <div class="card card-custom">
+                <div class="card-body" id="salesNumbers">
+                    <h5 class="card-title">Sales Leaderboard</h5>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Sales Week-to-Date</th>
+                                <th>Pace for the Month</th>
+                            </tr>
+                        </thead>
+                        <tbody id="salesLeaderboard"></tbody>
+                    </table>
                 </div>
             </div>
-        </div>
-        <div class="col-md-4 mb-4">
+            <!-- Additional Cards -->
+            <!-- Replace each of your other cards similarly here -->
+            <!-- Card 4 -->
             <div class="card card-custom">
-                <div class="card-body">
-                    Content 3
+                <div class="card-body" id="inspectionScore">
+                    <h5 class="card-title">Inspection Scores</h5>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Location</th>
+                                <th>Week 1</th>
+                                <th>Week 2</th>
+                                <th>Week 3</th>
+                                <th>Week 4</th>
+                            </tr>
+                        </thead>
+                        <tbody id="inspectionScoreTable">
+                            <!-- Inspection scores will be inserted here by JavaScript -->
+                        </tbody>
+                    </table>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- Row 2 -->
-    <div class="row">
-        <div class="col-md-4 mb-4">
+            <!-- ... other cards ... -->
+            <!-- Card 9 -->
             <div class="card card-custom">
-                <div class="card-body">
-                    Content 4
-                </div>
-            </div>
-        </div>
-        <div class="col-md-4 mb-4">
-            <div class="card card-custom">
-                <div class="card-body">
-                    Content 5
-                </div>
-            </div>
-        </div>
-        <div class="col-md-4 mb-4">
-            <div class="card card-custom">
-                <div class="card-body">
-                    Content 6
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Row 3 -->
-    <div class="row">
-        <div class="col-md-4 mb-4">
-            <div class="card card-custom">
-                <div class="card-body">
-                    Content 7
-                </div>
-            </div>
-        </div>
-        <div class="col-md-4 mb-4">
-            <div class="card card-custom">
-                <div class="card-body">
-                    Content 8
-                </div>
-            </div>
-        </div>
-        <div class="col-md-4 mb-4">
-            <div class="card card-custom">
-                <div class="card-body">
-                    Content 9
+                <div class="card-body" id="petitReminders">
+                    Petit site reminders ( bug prep only if heavy bugs; wheel blaster reminder 
                 </div>
             </div>
         </div>
     </div>
-</div>
 
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <script src="cleaningList.js"></script>
+    <script src="salesNumbers.js"></script>
+    <script src="inspectionScores.js"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
 </body>
 </html>
