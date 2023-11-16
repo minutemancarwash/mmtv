@@ -1,12 +1,12 @@
 function updateMessage() {
     var messages = [
-        "<h5>Sunday Cleaning</h5><p>Entry Arch<br>Presoak Arch<br>Presoak Foamers<br>High Speed Doors<br>1st 1/3 of Walls</p>",   // Sunday
-        "<h5>Monday Cleaning</h5><p>Top Wheel Brushes<br>Top Wheel Post<br>Triple Foamers</p>",   // Monday
-        "<h5>Tuesday Cleaning</h5><p>Tire Brush<br>Foaming Rainbars<br>Low pH Foamers</p>",  // Tuesday
-        "<h5>Wednesday Cleaning</h5><p>Petit Arms<br>Petit Photo Eyes + Nozzles<br>1st Gyro Set Brushes + Frame<br>Walls 2nd 1/3</p>",// Wednesday
-        "<h5>Thursday Cleaning</h5><p>2nd Set Gyro Brushes + Frame + Nozzles<br>Walls 3rd 1/3</p>", // Thursday
-        "<h5>Friday Cleaning</h5><p>Van Brush<br>LSW Brush<br>Nozzles<br>Drying Arches<br>Drying Foamers</p>",   // Friday
-        "<h5>Saturday Cleaning</h5><p>Blower Housings<br>Blower Arches<br>Tire Shine + Guards</p>"  // Saturday
+        "<h5>Sunday Cleaning</h5><p>&#9744; Entry Arch<br>&#9744; Presoak Arch<br>&#9744; Presoak Foamers<br>&#9744; High Speed Doors<br>&#9744; 1st 1/3 of Walls</p>",   // Sunday
+        "<h5>Monday Cleaning</h5><p>&#9744; Top Wheel Brushes<br>&#9744; Top Wheel Post<br>&#9744; Triple Foamers</p>",   // Monday
+        "<h5>Tuesday Cleaning</h5><p>&#9744; Tire Brush<br>&#9744; Foaming Rainbars<br>&#9744; Low pH Foamers</p>",  // Tuesday
+        "<h5>Wednesday Cleaning</h5><p>&#9744; Petit Arms<br>&#9744; Petit Photo Eyes + Nozzles<br>&#9744; 1st Gyro Set Brushes + Frame<br>&#9744; Walls 2nd 1/3</p>",// Wednesday
+        "<h5>Thursday Cleaning</h5><p>&#9744; 2nd Set Gyro Brushes + Frame + Nozzles<br>&#9744; Walls 3rd 1/3</p>", // Thursday
+        "<h5>Friday Cleaning</h5><p>&#9744; Van Brush<br>&#9744; LSW Brush<br>&#9744; Nozzles<br>&#9744; Drying Arches<br>&#9744; Drying Foamers</p>",   // Friday
+        "<h5>Saturday Cleaning</h5><p>&#9744; Blower Housings<br>&#9744; Blower Arches<br>&#9744; Tire Shine + Guards</p>"  // Saturday
     ];
 
     var today = new Date();
