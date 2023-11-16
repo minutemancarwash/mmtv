@@ -20,3 +20,7 @@
     max-width: 100%; /* Ensure table doesn't exceed the card's width */
     overflow-x: auto; /* Enables horizontal scrolling for smaller screens */
 }
+
+.container-fluid {
+  padding: 1rem;
+}
