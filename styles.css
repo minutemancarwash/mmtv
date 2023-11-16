@@ -18,6 +18,32 @@
     overflow-x: auto; /* Enables horizontal scrolling for smaller screens */
 }
 
-.card-body > div {
-    overflow-x: auto;
+@media (min-width: 1px)  and (max-width: 575px) { /* For 'xs' devices */
+  .card-columns {
+    column-count: 1;
+  }
+}
+
+@media (min-width: 576px)  and (max-width: 767px) { /* For 'sm devices */
+  .card-columns {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 768px)  and (max-width: 991px) { /* For 'md' devices */
+  .card-columns {
+    column-count: 3;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) { /* For 'lg' devices */
+  .card-columns {
+    column-count: 4;
+  }
+}
+
+@media (min-width: 1200px) { /* For 'xl' devices */
+  .card-columns {
+    column-count: 6;
+  }
 }
