@@ -5,7 +5,7 @@
   display: flex;
   justify-content: center; /* Center the SVG horizontally */
   align-items: center; /* Center the SVG vertically */
-  font-size: 1vw; /* Adjust as needed */
+  font-size: 1rem; /* Adjust as needed */
   margin: 0.5vw;
   padding: 1vw;
 }
