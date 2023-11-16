@@ -1,25 +1,22 @@
 function autoRefreshPage() {
-    var refreshMins = 10;
-    var refreshInterval = refreshMins * 60 * 1000; // 10 minutes in milliseconds
+    const refreshMins = 10;
+    const refreshInterval = refreshMins * 60 * 1000; // 10 minutes in milliseconds
 
-    // Simplified countdown function
-    function updateCountdown() {
-        var timeLeft = refreshInterval / 1000; // Time left in seconds
-        var minutes = Math.floor(timeLeft / 60);
-        var seconds = Math.floor(timeLeft % 60);
+    // Function to calculate and display the refresh time
+    function displayRefreshTime() {
+        const currentTime = new Date();
+        const refreshTime = new Date(currentTime.getTime() + refreshInterval);
+        const formattedTime = refreshTime.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: true });
 
-        // Display the countdown
-        document.getElementById('countdown').innerHTML = 'Next refresh in ' + minutes + ':' + seconds.toString().padStart(2, '0') + ' mins';
-
-        if (timeLeft > 0) {
-            setTimeout(updateCountdown, 1000); // Recursively call the function every second
-            refreshInterval -= 1000; // Decrease the time left
-        } else {
-            location.reload(); // Refresh the page
-        }
+        // Display the refresh time
+        document.getElementById('countdown').innerHTML = `The page will be refreshed at ${formattedTime}`;
     }
 
-    setTimeout(updateCountdown, 1000); // Start the countdown
+    displayRefreshTime(); // Call the function to display the time
+
+    setTimeout(function() {
+        location.reload();
+    }, refreshInterval);
 }
 
 window.onload = function() {
