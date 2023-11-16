@@ -1,4 +1,4 @@
-const noteFromDM = '<div class="card-body"><h5>Note from the DM</h5>Have an A1 Day!</div>';
+const noteFromDM = '<div class="card-body"><h5>Note from the DM</h5>Focus on getting the stains out of the brushes.</div>';
 
 document.getElementById("dmNote").innerHTML = noteFromDM; // Make sure this ID matches your table body's ID
 console.log('inserted note from dm div')
