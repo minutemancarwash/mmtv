@@ -1,5 +1,23 @@
- .card-custom {
-            color: black; /* Text color */
-            background-color: FEE600; /* Card background color */
-            border: 1px solid black; /* Card border color */
-        }
+ .card {
+  color: black; /* Text color */
+  background-color: #FEE600; /* Card background color */
+  border: 1px solid black; /* Card border color */
+  display: flex;
+  justify-content: center; /* Center the SVG horizontally */
+  align-items: center; /* Center the SVG vertically */
+}
+
+.card-body img {
+    max-width: 100%; /* Ensure it doesn't exceed the card's width */
+    height: auto; /* Maintain the aspect ratio */
+}
+
+.card-body .table {
+    width: 100%; /* Set table width to 100% of its container */
+    max-width: 100%; /* Ensure table doesn't exceed the card's width */
+    overflow-x: auto; /* Enables horizontal scrolling for smaller screens */
+}
+
+.card-body > div {
+    overflow-x: auto;
+}

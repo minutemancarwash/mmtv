@@ -26,7 +26,7 @@ function updateLeaderboard() {
     var daysInMonth = new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate();
     var currentDay = today.getDate();
 
-    var leaderboardContent = salesData.map(salesperson => {
+    var leaderboardRows = salesData.map(salesperson => {
         var pace = getSalesPace(salesperson.totalSalesThisMonth, daysInMonth, currentDay);
         return `<tr>
                     <td>${salesperson.name}</td>
@@ -35,7 +35,24 @@ function updateLeaderboard() {
                 </tr>`;
     }).join('');
 
-    document.getElementById("salesLeaderboard").innerHTML = leaderboardContent;
+    var leaderboardHTML = `
+        <div class="card-body">
+            <h5 class="card-title">Sales Leaderboard</h5>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Sales Week-to-Date</th>
+                        <th>Pace for the Month</th>
+                    </tr>
+                </thead>
+                <tbody id="salesLeaderboard">${leaderboardRows}</tbody>
+            </table>
+        </div>
+    `;
+
+    document.getElementById("salesNumbers").innerHTML = leaderboardHTML;
 }
 
 updateLeaderboard();
+console.log('Inserted sales leaderboard div');

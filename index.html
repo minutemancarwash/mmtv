@@ -1,92 +1,35 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Bootstrap 9-Section Template</title>
+    <title>CV TV Information Board</title>
+    <link rel="icon" type="image/svg+xml" href="https://r2.cleanviewautowash.com/logo.svg">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-    <style>
-        .card-custom {
-            color: black; /* Text color */
-            background-color: #FEE600; /* Card background color */
-            border: 1px solid black; /* Card border color */
-        }
-    </style>
+    <link rel="stylesheet" type="text/css" href="styles.css">
 </head>
 <body>
 
     <div class="container mt-5">
         <div class="card-columns">
             <!-- Logo Card -->
-            <div class="card card-custom">
-                <div class="card-body">
-                    <a href="https://www.cleanviewautowash.com" target="_blank"><img src="https://r2.cleanviewautowash.com/logo.svg"></a>
-                </div>
-            </div>
+            <div class="card" id="logo"></div>
             <!-- Cleaning List Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="cleaningList"></div>
-            </div>
+            <div class="card" id="cleaningList"></div>
             <!-- Sales Leaderboard Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="salesNumbers">
-                    <h5 class="card-title">Sales Leaderboard</h5>
-                    <table class="table">
-                        <thead>
-                            <tr>
-                                <th>Name</th>
-                                <th>Sales Week-to-Date</th>
-                                <th>Pace for the Month</th>
-                            </tr>
-                        </thead>
-                        <tbody id="salesLeaderboard"></tbody>
-                    </table>
-                </div>
-            </div>
+            <div class="card" id="salesNumbers"></div>
             <!-- Inspection Scores Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="inspectionScore">
-                    <h5 class="card-title">Inspection Scores</h5>
-                    <table class="table">
-                        <thead>
-                            <tr>
-                                <th>Location</th>
-                                <th>Week 1</th>
-                                <th>Week 2</th>
-                                <th>Week 3</th>
-                                <th>Week 4</th>
-                            </tr>
-                        </thead>
-                        <tbody id="inspectionScoreTable">
-                            <!-- Inspection scores will be inserted here by JavaScript -->
-                        </tbody>
-                    </table>
-                </div>
-            </div>
+            <div class="card" id="inspectionScore"></div>
             <!-- Petit Reminders Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="petitReminders">
-                    <h5>Petit Site Reminders</h5>Bug spray, less is more! Too much causes cars to not dry as well.<br>Use the wheel well button only for visibly muddy wheel wells. Water cost has risen! 
-                </div>
-            </div>
+            <div class="card" id="petitReminders"></div>
             <!-- DM Notes Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="gmNote"><h5>Note from the DM</h5>Have an A1 day</div>
-            </div>
+            <div class="card" id="dmNote"></div>
             <!-- Company Events Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="companyEvents"><h5>Upcoming Events</h5>Nov 23 close at 6pm<br>Nov 24 Closed<br>Black Friday/Cyber Monday Gift Card promo starts. $50=70 $100=150<br>Dec 24 close at 6pm<br>Dec 25 Closed<br>Dec 31 close at 6pm<br>Jan 1 Closed</div>
-            </div>
+            <div class="card" id="companyEvents"></div>
             <!-- Company Policies Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="companyPolicies"><h5>Company Handbook</h5><a href="https://r2.cleanviewautowash.com/handbook.pdf"><img src="https://r2.cleanviewautowash.com/handbookqr.png"></a></div>
-            </div>
+            <div class="card" id="companyPolicies"></div>
             <!-- Weather Forecast Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="weatherForecast"></div>
-            </div>
+            <div class="card" id="weatherForecast"></div>
             <!-- Resources Card -->
-            <div class="card card-custom">
-                <div class="card-body" id="resources"><h5>Reference Docs</h5><a href="https://docs.cleanviewautowash.com" target="_blank">docs.cleanviewautowash.com</a></div>
-            </div>
+            <div class="card" id="resources"></div>
         </div>
     </div>
 
@@ -94,6 +37,13 @@
     <script src="salesNumbers.js"></script>
     <script src="inspectionScores.js"></script>
     <script src="weatherForecast.js"></script>
+    <script src="dmNote.js"></script>
+    <script src="petitReminders.js"></script>
+    <script src="companyPolicies.js"></script>
+    <script src="resources.js"></script>
+    <script src="logo.js"></script>
+    <script src="companyEvents.js"></script>
+    <script src="refreshInterval.js"></script>
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>

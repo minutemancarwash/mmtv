@@ -45,10 +45,11 @@ function displayWeather(forecastData) {
 
     // Example: Displaying the first day's forecast
     const firstDayForecast = forecastData.properties.periods[0];
-    weatherDiv.innerHTML = `<h3>${firstDayForecast.name}</h3>
-                            <p>${firstDayForecast.detailedForecast}</p>`;
+    weatherDiv.innerHTML = `<div class="card-body"><h3>${firstDayForecast.name}</h3>
+                            <p>${firstDayForecast.detailedForecast}</p></div>`;
 }
 
 // Example usage
 // Replace with the latitude and longitude of the location you want to fetch the weather for
 fetchWeather(42.626865375432864, -82.86601301734724);
+console.log('inserted weather div')

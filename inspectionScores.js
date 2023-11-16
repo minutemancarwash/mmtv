@@ -6,13 +6,31 @@ var inspectionScores = {
 };
 
 function updateInspectionScores() {
-    var content = Object.entries(inspectionScores).map(([location, scores]) => {
-        var scoresHtml = scores.map(score => `<td>${score.toFixed(2)}%</td>`).join(''); // Using toFixed(2)
+    var tableRows = Object.entries(inspectionScores).map(([location, scores]) => {
+        var scoresHtml = scores.map(score => `<td>${score.toFixed(2)}%</td>`).join('');
         return `<tr><td>${location}</td>${scoresHtml}</tr>`;
     }).join('');
 
-    document.getElementById("inspectionScoreTable").innerHTML = content; // Make sure this ID matches your table body's ID
+    var inspectionScoresHTML = `
+        <div class="card-body" style="overflow-x: auto;>
+            <h5 class="card-title">Inspection Scores</h5>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Location</th>
+                        <th>Week 1</th>
+                        <th>Week 2</th>
+                        <th>Week 3</th>
+                        <th>Week 4</th>
+                    </tr>
+                </thead>
+                <tbody id="inspectionScoreTable">${tableRows}</tbody>
+            </table>
+        </div>
+    `;
+
+    document.getElementById("inspectionScore").innerHTML = inspectionScoresHTML;
 }
 
 updateInspectionScores();
-
+console.log('Inserted inspection scores div');
