@@ -5,6 +5,9 @@
   display: flex;
   justify-content: center; /* Center the SVG horizontally */
   align-items: center; /* Center the SVG vertically */
+  font-size: 1vw; /* Adjust as needed */
+  margin: 0.5vw;
+  padding: 1vw;
 }
 
 .card-body img {
@@ -12,38 +15,8 @@
     height: auto; /* Maintain the aspect ratio */
 }
 
-.card-body .table {
+.card-body .table tbody {
     width: 100%; /* Set table width to 100% of its container */
     max-width: 100%; /* Ensure table doesn't exceed the card's width */
     overflow-x: auto; /* Enables horizontal scrolling for smaller screens */
-}
-
-@media (min-width: 1px)  and (max-width: 575px) { /* For 'xs' devices */
-  .card-columns {
-    column-count: 1;
-  }
-}
-
-@media (min-width: 576px)  and (max-width: 767px) { /* For 'sm devices */
-  .card-columns {
-    column-count: 6;
-  }
-}
-
-@media (min-width: 768px)  and (max-width: 991px) { /* For 'md' devices */
-  .card-columns {
-    column-count: 6;
-  }
-}
-
-@media (min-width: 992px) and (max-width: 1199px) { /* For 'lg' devices */
-  .card-columns {
-    column-count: 6;
-  }
-}
-
-@media (min-width: 1200px) { /* For 'xl' devices */
-  .card-columns {
-    column-count: 6;
-  }
 }
