@@ -1,5 +1,5 @@
 function autoRefreshPage() {
-    const refreshMins = 10;
+    const refreshMins = 0.5;
     const refreshInterval = refreshMins * 60 * 1000; // 10 minutes in milliseconds
 
     // Function to calculate and display the refresh time
