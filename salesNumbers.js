@@ -36,7 +36,7 @@ function updateLeaderboard() {
     }).join('');
 
     var leaderboardHTML = `
-        <div class="card-body">
+        <div class="card-body" style="overflow-x: auto;>
             <h5 class="card-title">Sales Leaderboard</h5>
             <table class="table">
                 <thead>
