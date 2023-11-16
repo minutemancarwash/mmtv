@@ -25,3 +25,33 @@
   padding: 1rem;
   background-color: white;
 }
+
+/* Custom styles for card columns */
+
+/* Large screens (6 columns) */
+@media (min-width: 1200px) {
+    .card-columns {
+        column-count: 6;
+    }
+}
+
+/* Medium screens (4 columns) */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .card-columns {
+        column-count: 4;
+    }
+}
+
+/* Small screens (2 columns) */
+@media (max-width: 767px) {
+    .card-columns {
+        column-count: 2;
+    }
+}
+
+/* Extra small screens (1 column) */
+@media (max-width: 575px) {
+    .card-columns {
+        column-count: 1;
+    }
+}
