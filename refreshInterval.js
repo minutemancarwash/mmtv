@@ -1,28 +1,25 @@
 function autoRefreshPage() {
-    const refreshMins = 10;
-    const refreshInterval = refreshMins * 60 * 1000; // 10 minutes in milliseconds
-    const startTime = new Date().getTime(); // Get current time at start
+    var refreshMins = 10;
+    var refreshInterval = refreshMins * 60 * 1000; // 10 minutes in milliseconds
 
-    // Function to update countdown
+    // Simplified countdown function
     function updateCountdown() {
-        const currentTime = new Date().getTime();
-        const timeLeft = startTime + refreshInterval - currentTime;
-        const minutes = Math.floor(timeLeft / (1000 * 60));
-        const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+        var timeLeft = refreshInterval / 1000; // Time left in seconds
+        var minutes = Math.floor(timeLeft / 60);
+        var seconds = Math.floor(timeLeft % 60);
 
-        // Display the countdown in the footer
-        document.getElementById('countdown').innerHTML = `Next refresh in ${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')} mins`;
+        // Display the countdown
+        document.getElementById('countdown').innerHTML = 'Next refresh in ' + minutes + ':' + seconds.toString().padStart(2, '0') + ' mins';
 
-        if (timeLeft < 0) {
-            clearInterval(interval); // Stop the interval after refresh
-            location.reload();
+        if (timeLeft > 0) {
+            setTimeout(updateCountdown, 1000); // Recursively call the function every second
+            refreshInterval -= 1000; // Decrease the time left
+        } else {
+            location.reload(); // Refresh the page
         }
     }
 
-    // Update countdown every second
-    const interval = setInterval(updateCountdown, 1000);
-
-    console.log(`refresh interval set to ${refreshMins} minutes`);
+    setTimeout(updateCountdown, 1000); // Start the countdown
 }
 
 window.onload = function() {
