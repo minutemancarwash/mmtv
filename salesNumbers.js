@@ -43,7 +43,6 @@ function updateLeaderboard(salesData) {
     </tr>`).join('');
 
     const leaderboardHTML = `
-        <div class="card-body" style="overflow-x: auto;">
             <h5 class="card-title">Sales Leaderboard</h5>
             <table class="table">
                 <thead>
@@ -54,7 +53,6 @@ function updateLeaderboard(salesData) {
                 </thead>
                 <tbody id="salesLeaderboard">${leaderboardRows}</tbody>
             </table>
-        </div>
     `;
 
     document.getElementById("salesNumbers").innerHTML = leaderboardHTML;

@@ -12,7 +12,6 @@ function updateInspectionScores() {
     }).join('');
 
     var inspectionScoresHTML = `
-        <div class="card-body" style="overflow-x: auto;>
             <h5 class="card-title">Inspection Scores</h5>
             <table class="table">
                 <thead>
@@ -26,7 +25,6 @@ function updateInspectionScores() {
                 </thead>
                 <tbody id="inspectionScoreTable">${tableRows}</tbody>
             </table>
-        </div>
     `;
 
     document.getElementById("inspectionScore").innerHTML = inspectionScoresHTML;
