@@ -1,33 +1,76 @@
-var closingPercent = {
-    "CV1": [13.25, 15.38, 10.91, 12.00, 0, 0, 0],
-    "CV3": [6.82, 6.85, 4.23, 10.34, 0, 0, 0],
-    "CV4": [6.98, 22.39, 26.03, 18.37, 0, 0, 0],
-    "CV5": [42.86, 33.33, 26.83, 29.17, 0, 0, 0],
-};
+async function getSalesDataFromSheet(range) {
+    const spreadsheetId = '12M7t8SIJE5QXU_m-yPxxfH_ehXRjKCOmH1NXQJcUp0E';
+    // Use the provided range or default to the initial value
+    const actualRange = range || '11/12-11/18!B26:AC26';
+    const apiKey = 'AIzaSyBTFfyncsd057Al8HC7zE1l-NVetyCjY5E';
+    const encodedRange = encodeURIComponent(actualRange);
+    const url = `https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values/${encodedRange}?key=${apiKey}`;
+    console.log(`the url is ${url}`)
 
-function updateClosingPercent() {
-    var daysOfWeek = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-    var tableHeaders = Object.keys(closingPercent);
-    
-    var headerRow = `<tr><th>Day</th>${tableHeaders.map(location => `<th>${location}</th>`).join('')}</tr>`;
+    try {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+        const data = await response.json();
 
-    var tableRows = daysOfWeek.map((day, index) => {
-        var dayScores = tableHeaders.map(location => `<td>${closingPercent[location][index].toFixed(2)}%</td>`).join('');
-        return `<tr><td>${day}</td>${dayScores}</tr>`;
-    }).join('');
+        // Organizing the data
+        const locations = ['CV1', 'CV3', 'CV4', 'CV5'];
+        let organizedData = {};
 
-    var closingPercentHTML = `
-        <div class="card-body" style="overflow-x: auto;">
-            <h5 class="card-title">Closing Percents</h5>
-            <table class="table">
-                <thead>${headerRow}</thead>
-                <tbody id="closingPercentTable">${tableRows}</tbody>
-            </table>
-        </div>
-    `;
+        data.values[0].forEach((value, index) => {
+            let location = locations[index % locations.length];
+            if (!organizedData[location]) {
+                organizedData[location] = [];
+            }
+            organizedData[location].push(value);
+        });
 
-    document.getElementById("closingPercent").innerHTML = closingPercentHTML;
+        updateTable(organizedData);
+
+    } catch (error) {
+        console.error('Error fetching data:', error);
+    }
 }
 
-updateClosingPercent();
-console.log('Inserted closing percent div');
+function updateTable(data) {
+    const daysOfWeek = ['Sun', 'Mon', 'Tue', 'Wed', 'Thr', 'Fri', 'Sat'];
+
+    let tableHTML = '<table class="table"><thead><h5 class="card-title">Closing Percents</h5><tr>';
+
+    // Add an empty header cell for alignment
+    tableHTML += '<th></th>';
+
+    // Create table headers for locations
+    for (const location in data) {
+        tableHTML += `<th>${location}</th>`;
+    }
+    tableHTML += '</tr></thead><tbody>';
+
+    // Create rows labeled with days of the week
+    for (let i = 0; i < 7; i++) {
+        tableHTML += `<tr><th>${daysOfWeek[i]}</th>`;
+        for (const location in data) {
+            let value = data[location][i];
+            // Replace '#DIV/0!' and undefined values with an empty string
+            value = (value === '#DIV/0!' || value === undefined) ? '' : value;
+            tableHTML += `<td>${value}</td>`;
+        }
+        tableHTML += '</tr>';
+    }
+
+    tableHTML += '</tbody></table><div><input type="text" id="rangeInput" placeholder="Enter range (e.g., 11/12-11/18!B25:AC25)" /><button onclick="editRangeAndRefresh()">Edit Range</button></div>';
+
+    document.getElementById("closingPercent").innerHTML = tableHTML;
+}
+
+
+function editRangeAndRefresh() {
+    const newRange = document.getElementById('rangeInput').value;
+    if (newRange) {
+        getSalesDataFromSheet(newRange);
+    } else {
+        alert("Please enter a valid range.");
+    }
+}
+
+// Start the process
+getSalesDataFromSheet();
