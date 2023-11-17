@@ -43,7 +43,7 @@ function updateLeaderboard(salesData) {
     </tr>`).join('');
 
     const leaderboardHTML = `
-            <h5 class="card-title">Sales Leaderboard</h5>
+            <h5>Sales Leaderboard</h5>
             <table class="table">
                 <thead>
                     <tr>

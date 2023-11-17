@@ -82,7 +82,7 @@ function updateInspectionTable(inspectionData) {
     }
 
     const inspectionTableHTML = `
-            <h5 class="card-title">Inspection Scores</h5>
+            <h5>Inspection Scores</h5>
             <table class="table">
                 <thead>${tableHeaders}</thead>
                 <tbody id="inspectionScores">${tableRows}</tbody>

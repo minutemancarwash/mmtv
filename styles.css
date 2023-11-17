@@ -1,37 +1,59 @@
- .card {
-  color: black; /* Text color */
-  background-color: #FEE600; /* Card background color */
-  border: 1px solid black; /* Card border color */
-  display: flex;
-  justify-content: center; /* Center the SVG horizontally */
-  align-items: center; /* Center the SVG vertically */
-  font-size: 1rem; /* Adjust as needed */
-  margin: 0.5vw;
-  padding: 1vw;
-  overflow-x: auto;
-  margin: 10px; /* optional, adjust as needed for spacing */
-  font-size: clamp(0.8rem, 2vw, 1.2rem); /* Adjust values as needed */
-  break-inside: avoid; /* Prevents cards from being split across columns */
-  margin-bottom: 10px; /* Adjust as needed */
+.grid-item {
+  float: left;
+  border: 2px solid hsla(0, 0%, 0%, 0.5);
+  background-color: #fee600;
+  border-radius: 10px; /* Adjust this value to control the roundness */
+  max-width: 50rem;
 }
 
-.card-body img {
-    max-width: 100%; /* Ensure it doesn't exceed the card's width */
-    height: auto; /* Maintain the aspect ratio */
+.logo {
+  width: 13rem;
 }
 
-.card-body .table tbody {
-    width: 100%; /* Set table width to 100% of its container */
-    max-width: 100%; /* Ensure table doesn't exceed the card's width */
-    overflow-x: auto; /* Enables horizontal scrolling for smaller screens */
+.cleaningList{
+  width: 20rem;
 }
 
-.container-fluid {
-  padding: 1rem;
-  background-color: white;
+.companyPolicies{
+  width: 20rem;
 }
 
-.card-columns {
-    column-count: 3; /* Adjust the number of columns as needed */
-    column-gap: 10px;
+.resources{
+  width: 20rem;
+}
+
+.salesNumbers{
+  width: 20rem;
+}
+
+.inspectionScore{
+  width: 20rem;
+}
+
+.closingPercent{
+  width: 20rem;
+}
+
+.petitReminders{
+  width: 20rem;
+}
+
+.dmNote{
+  width: 20rem;
+}
+
+.companyEvents{
+  width: 20rem;
+}
+
+.weatherForecast{
+  width: 20rem;
+}
+
+.wifiCard{
+  width: 20rem;
+}
+
+.flagStatus{
+  width: 20rem;
 }

@@ -7,27 +7,25 @@
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
     <link rel="stylesheet" type="text/css" href="styles.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.js"></script>
+    <script src="https://unpkg.com/masonry-layout@4.2.2/dist/masonry.pkgd.min.js"></script>
 </head>
 
 <body>
 
-    <div class="container-fluid">
-        <div class="card-columns">
-            <div class="card" id="logo"></div>
-            <div class="card" id="cleaningList"></div>
-            <div class="card" id="companyPolicies"></div>
-            <div class="card" id="resources"></div>
-            <div class="card" id="salesNumbers"></div>
-            <div class="card" id="inspectionScore"></div>
-            <div class="card" id="closingPercent"></div>
-            <div class="card" id="petitReminders"></div>
-            <div class="card" id="dmNote"></div>
-            <div class="card" id="companyEvents"></div>
-            <div class="card" id="weatherForecast"></div>
-            <div class="card" id="wifiCard"></div>
-            <div class="card" id="flagStatus"><h5 class="card-title">Full-Staff or Half-Staff?</h5><script src="https://halfstaff.org/widgets/us-half-staff-flags.js"></script></div>
-        </div>
+    <div class="grid">
+            <div class="grid-item logo" id="logo"></div>
+            <div class="grid-item cleaningList" id="cleaningList"></div>
+            <div class="grid-item companyPolicies" id="companyPolicies"></div>
+            <div class="grid-item resources" id="resources"></div>
+            <div class="grid-item salesNumbers" id="salesNumbers"></div>
+            <div class="grid-item inspectionScore" id="inspectionScore"></div>
+            <div class="grid-item closingPercent" id="closingPercent"></div>
+            <div class="grid-item petitReminders" id="petitReminders"></div>
+            <div class="grid-item dmNote" id="dmNote"></div>
+            <div class="grid-item companyEvents" id="companyEvents"></div>
+            <div class="grid-item weatherForecast" id="weatherForecast"></div>
+            <div class="grid-item wifiCard" id="wifiCard"></div>
+            <div class="grid-item flagStatus" id="flagStatus"><h5 class="card-title">Full-Staff or Half-Staff?</h5><script src="https://halfstaff.org/widgets/us-half-staff-flags.js"></script></div>
     </div>
 
     <script src="salesNumbers.js"></script>
@@ -42,12 +40,10 @@
     <script src="companyEvents.js"></script>
     <script src="closingPercent.js"></script>
     <script src="wifiCard.js"></script>
-    <script src="masonrny.js"></script>
+    <script src="masonry.js"></script>
     <script src="refreshInterval.js"></script>
 
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
 
 </body>
 

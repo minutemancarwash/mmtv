@@ -34,7 +34,7 @@ async function getSalesDataFromSheet(range) {
 function updateTable(data) {
     const daysOfWeek = ['Sun', 'Mon', 'Tue', 'Wed', 'Thr', 'Fri', 'Sat'];
 
-    let tableHTML = '<table class="table"><thead><h5 class="card-title">Closing Percents</h5><tr>';
+    let tableHTML = '<table class="table"><thead><h5>Closing Percents</h5><tr>';
 
     // Add an empty header cell for alignment
     tableHTML += '<th></th>';

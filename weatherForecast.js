@@ -45,8 +45,8 @@ function displayWeather(forecastData) {
 
     // Example: Displaying the first day's forecast
     const firstDayForecast = forecastData.properties.periods[0];
-    weatherDiv.innerHTML = `<div class="card-body"><h5 class="card-title">${firstDayForecast.name}</h5>
-                            <p>${firstDayForecast.detailedForecast}</p></div>`;
+    weatherDiv.innerHTML = `<h5>${firstDayForecast.name}</h5>
+                            <p>${firstDayForecast.detailedForecast}</p>`;
 }
 
 // Example usage
