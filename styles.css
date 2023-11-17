@@ -1,9 +1,18 @@
+.background{
+  background-color: black;
+}
+
+.grid{
+  padding: 1rem;
+}
+
 .grid-item {
   float: left;
   border: 2px solid hsla(0, 0%, 0%, 0.5);
-  background-color: #fee600;
+  background-color: #ffffff;
   border-radius: 10px; /* Adjust this value to control the roundness */
   max-width: 50rem;
+  padding: 1rem;
 }
 
 .logo {
@@ -15,11 +24,11 @@
 }
 
 .companyPolicies{
-  width: 20rem;
+  width: 13rem;
 }
 
 .resources{
-  width: 20rem;
+  width: 13rem;
 }
 
 .salesNumbers{
@@ -27,11 +36,11 @@
 }
 
 .inspectionScore{
-  width: 20rem;
+  width: 30rem;
 }
 
 .closingPercent{
-  width: 20rem;
+  width: 30rem;
 }
 
 .petitReminders{
@@ -51,9 +60,15 @@
 }
 
 .wifiCard{
-  width: 20rem;
+  width: 13rem;
 }
 
 .flagStatus{
-  width: 20rem;
+  width: 12rem;
+}
+
+h5{
+  color: #fee600;
+  font-weight: bold;
+  font-size: 2rem;
 }
