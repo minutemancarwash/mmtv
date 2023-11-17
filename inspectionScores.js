@@ -62,7 +62,7 @@ function updateInspectionTable(inspectionData) {
         startDate.setDate(startDate.getDate() + (7 - startDate.getDay()));
     }
 
-    let tableHeaders = `<tr><th></th>${inspectionData.map(store => `<th>${store.location}</th>`).join('')}</tr>`;
+    let tableHeaders = `<tr><th>Week of:</th>${inspectionData.map(store => `<th>${store.location}</th>`).join('')}</tr>`;
     let tableRows = '';
 
     for (let i = 0; i < 13; i++) { // 13 weeks
@@ -70,7 +70,7 @@ function updateInspectionTable(inspectionData) {
         endDate.setDate(endDate.getDate() + 6); // End date is Saturday of the same week
 
         // Format: MM/DD-MM/DD
-        const dateRange = `${startDate.getMonth() + 1}/${startDate.getDate()}-${endDate.getMonth() + 1}/${endDate.getDate()}`;
+        const dateRange = `${startDate.getMonth() + 1}/${startDate.getDate()}`;
         tableRows += `<tr><td>${dateRange}</td>`;
 
         inspectionData.forEach(store => {
@@ -82,13 +82,11 @@ function updateInspectionTable(inspectionData) {
     }
 
     const inspectionTableHTML = `
-        <div class="card-body" style="overflow-x: auto;">
-            <h5 class="card-title">Weekly Inspection Scores</h5>
+            <h5 class="card-title">Inspection Scores</h5>
             <table class="table">
                 <thead>${tableHeaders}</thead>
                 <tbody id="inspectionScores">${tableRows}</tbody>
             </table>
-        </div>
     `;
 
     document.getElementById("inspectionScore").innerHTML = inspectionTableHTML;
