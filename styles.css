@@ -72,3 +72,11 @@ h5{
   font-weight: bold;
   font-size: 2rem;
 }
+
+.hidden {
+  display: none;
+}
+
+.visible {
+  display: block;
+}
