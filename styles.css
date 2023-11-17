@@ -16,7 +16,10 @@
   max-width: 25rem;
 }
 
-
+img {
+    width: 10rem;
+    height: auto;
+}
 
 /*.logo {
   width: 13rem;
