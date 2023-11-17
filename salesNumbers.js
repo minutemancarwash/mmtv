@@ -48,7 +48,7 @@ function updateLeaderboard(salesData) {
                 <thead>
                     <tr>
                         <th>Name</th>
-                        <th>Sales Number</th>
+                        <th>Week to Date</th>
                     </tr>
                 </thead>
                 <tbody id="salesLeaderboard">${leaderboardRows}</tbody>
