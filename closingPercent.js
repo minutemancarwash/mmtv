@@ -57,7 +57,8 @@ function updateTable(data) {
         tableHTML += '</tr>';
     }
 
-    tableHTML += '</tbody></table><div><input type="text" id="rangeInput" placeholder="Enter range (e.g., 11/12-11/18!B25:AC25)" /><button onclick="editRangeAndRefresh()">Edit Range</button></div>';
+    tableHTML += '</tbody></table>';
+    // put this in to display the edit range button <div><input type="text" id="rangeInput" placeholder="Enter range (e.g., 11/12-11/18!B25:AC25)" /><button onclick="editRangeAndRefresh()">Edit Range</button></div>
 
     document.getElementById("closingPercent").innerHTML = tableHTML;
 }
