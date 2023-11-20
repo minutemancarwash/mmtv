@@ -26,13 +26,17 @@ img {
   justify-content: center; /* Centers horizontally */
   align-items: center;     /* Centers vertically */
   height: 100vh;           /* Full viewport height */
+  position: fixed;         /* Makes the container fixed position */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;           /* High z-index to ensure it's on top */
+
   /* Add custom properties for easy adjustment */
   --horizontal-position: center;
   --vertical-position: center;
 }
-
-/* To adjust the position, you can change the values of these custom properties in your CSS */
-
 
 /*.logo {
   width: 13rem;
