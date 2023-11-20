@@ -21,6 +21,19 @@ img {
     height: auto;
 }
 
+.flagStatus {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  height: 100vh;           /* Full viewport height */
+  /* Add custom properties for easy adjustment */
+  --horizontal-position: center;
+  --vertical-position: center;
+}
+
+/* To adjust the position, you can change the values of these custom properties in your CSS */
+
+
 /*.logo {
   width: 13rem;
 }
