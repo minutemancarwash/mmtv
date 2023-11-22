@@ -33,9 +33,9 @@ img {
   bottom: 0;
   z-index: 1000;           /* High z-index to ensure it's on top */
 
-  /* Add custom properties for easy adjustment */
+  /* Add custom properties for easy adjustment 
   --horizontal-position: center;
-  --vertical-position: center;
+  --vertical-position: center; */
 }
 
 /*.logo {
