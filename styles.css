@@ -23,14 +23,12 @@ img {
 
 .flagStatus {
   display: flex;
-  justify-content: center; /* Centers horizontally */
-  align-items: center;     /* Centers vertically */
   height: 100vh;           /* Full viewport height */
   position: fixed;         /* Makes the container fixed position */
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  top: 45px;
+  left: 850px;
+  right: 0px;
+  bottom: 0px;
   z-index: 1000;           /* High z-index to ensure it's on top */
 
   /* Add custom properties for easy adjustment 
