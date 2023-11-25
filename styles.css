@@ -25,12 +25,16 @@ h5{
 }
 
 .weatherForecast{
-  width: 20%;    
+  width: 20%;
+  height: 120px;
+  padding: 1vh;
   position: absolute;
-  top: 30px;
-  left: 1100px;
+  top: 10px;
+  left: 1150px;
   right: 0px;
   bottom: 0px;
   z-index: 1000;
   color: #fee600;
+  background-color: black;
+  font-size: 8pt;
 }
