@@ -24,7 +24,7 @@ img {
 .flagStatus {
   display: flex;
   height: 100vh;           /* Full viewport height */
-  position: fixed;         /* Makes the container fixed position */
+  position: relative;         /* Makes the container fixed position */
   top: 80px;
   left: 850px;
   right: 0px;
