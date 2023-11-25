@@ -8,7 +8,7 @@ img {
 }
 
 h5{
-  color: #000000;
+  color: #fee600;
   font-weight: bold;
   font-size: 1rem;
 }
@@ -22,4 +22,15 @@ h5{
   right: 0px;
   bottom: 0px;
   z-index: 1000;
+}
+
+.weatherForecast{
+  width: 20%;    
+  position: absolute;
+  top: 30px;
+  left: 1100px;
+  right: 0px;
+  bottom: 0px;
+  z-index: 1000;
+  color: #fee600;
 }
