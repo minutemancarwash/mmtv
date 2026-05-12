@@ -10,7 +10,7 @@ function fetchWeather(latitude, longitude) {
         method: 'GET',
         headers: {
             // Replace 'YourAppName' with the name of your application
-            'User-Agent': 'CVTV, alex.genson@cleanviewautowash.com'
+            'User-Agent': 'MMTV, minuteman@minutemancarwash.com'
         }
     })
     .then(response => {
